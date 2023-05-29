@@ -12,3 +12,22 @@ So the Book Point to line to Plane
 explains this Language of Expression.
 I think that a equal Theory of Music would
 Change the World Fundamental.
+
+Wassily Kandinsky
+Circles in Math
+Circles in Art
+Program Development
+Evolution of Art
+Evolution of Wassily Kandinsky Art
+Color Green
+Green in Art
+Green by Wassily Kandinsky
+Color Brown
+Color Brown in Art
+Color Brown by Wassily Kandinsky
+Lines in Math
+Lines in Art
+Lines by Wassily Kandinsky
+Wassily Kandinsky Point to Line to Plane
+Semantics of Music
+Semiotics of Music
