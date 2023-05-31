@@ -8,3 +8,5 @@ or even dedicated to him.
 [[ Kandinsky Extended Circle Spreader V1 ]]
 
 [[ Kandinsky Triangle Direction Contrast V1 ]]
+
+[[ The Kandinsky Circle Weight Contrast V1 ]]
