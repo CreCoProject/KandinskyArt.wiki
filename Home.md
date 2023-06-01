@@ -10,3 +10,5 @@ or even dedicated to him.
 [[ Kandinsky Triangle Direction Contrast V1 ]]
 
 [[ The Kandinsky Circle Weight Contrast V1 ]]
+
+[[ The Kandinsky Rectangle Contrast V1 ]]
