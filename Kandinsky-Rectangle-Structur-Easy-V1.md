@@ -36,10 +36,34 @@ https://www.artforum.com/print/196906/hofmann-s-rectangles-36486
 https://legacyweb.philamuseum.org/doc_downloads/education/lessonPlans/Art%20and%20the%20Golden%20Rectangle.pdf
 https://www.nga.gov/learn/teachers/lessons-activities/elements-of-art/shape.html
 
-Rectangles by Wassily Kandinsky
-Structure in Math
-Structure in Art
-Structure by Wassily Kandinsky
+## Rectangles by Wassily Kandinsky
+https://www.wikiart.org/en/wassily-kandinsky/three-rectangles-1930
+https://www.wassilykandinsky.net/work-357.php
+https://www.wassilykandinsky.net/work-614.php
+https://artsandculture.google.com/asset/12-rechtecke-thirteen-rectangles-kandinsky-vassily/GwHrkzRqPbaDtA
+https://www.bildergipfel.de/fine_art_prints/search_by_art_styles/20th_century/13_rectangles_wassily_kandinsky
+
+## Structure in Math
+https://en.wikipedia.org/wiki/Mathematical_structure
+https://en.wikipedia.org/wiki/Structure_(mathematical_logic)
+https://truebeautyofmath.com/what-is-a-mathematical-structure/
+https://abstractmath.org/MM/MMMathStructure.htm
+https://www2.mat.ulaval.ca/fileadmin/Pages_personnelles_des_profs/hm/H14_Mac_Lane_Phil_Math_1996.pdf
+
+## Structure in Art
+https://alg.manifoldapp.org/read/introduction-to-art-design-context-and-meaning/section/0af11327-5ea5-4cd5-a44d-7901ce9738a0
+https://en.wikipedia.org/wiki/Structural_art
+https://art21.org/watch/art-in-the-twenty-first-century/s3/structures/
+https://realismtoday.com/figurative-art-underlying-structure/
+https://www.britannica.com/art/structure-art
+
+## Structure by Wassily Kandinsky
+https://www.wassilykandinsky.net/work-374.php
+https://www.wassilykandinsky.net/work-680.php
+https://arthive.com/wassilykandinsky/works/517948~Angular_Structure
+https://www.pinterest.de/pin/54606214220073100/
+https://www.pinterest.com/pin/31736372345827675/
+
 Structure by Piet Mondrian
 Heinz Mack
 Artists Group Zerro
