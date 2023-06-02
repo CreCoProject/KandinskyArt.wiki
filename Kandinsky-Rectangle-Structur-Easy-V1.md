@@ -64,11 +64,48 @@ https://arthive.com/wassilykandinsky/works/517948~Angular_Structure
 https://www.pinterest.de/pin/54606214220073100/
 https://www.pinterest.com/pin/31736372345827675/
 
-Structure by Piet Mondrian
-Heinz Mack
-Artists Group Zerro
-Structure by Heniz Mack
-White and Black in Art
+## Structure by Piet Mondrian
+https://www.piet-mondrian.org/
+https://de.wikipedia.org/wiki/Piet_Mondrian
+https://www.researchgate.net/figure/A-Mondrian-like-structure-created-from-a-two-dimensional-point-set-utilizing-KdTrees_fig2_336315926
+https://arxiv.org/pdf/2011.00843
+https://www.amazon.com/Piet-Mondrian-1872-1944-Structures-Paperback/dp/B00YZMCIWC
+
+## Heinz Mack
+https://de.wikipedia.org/wiki/Heinz_Mack
+https://mack-kunst.de/
+http://www.artnet.de/k%C3%BCnstler/heinz-mack/
+https://www.van-ham.com/de/kuenstler/heinz-mack.html
+https://www.galerie-breckner.de/kategorie/heinz-mack/
+
+## Artists Group Zero
+https://magazine.artland.com/art-movement-zero-group/
+https://de.wikipedia.org/wiki/ZERO
+https://en.wikipedia.org/wiki/Zero_(art)
+https://www.tate.org.uk/art/art-terms/z/zero
+https://www.widewalls.ch/magazine/zero-art-group
+
+## Structure by Heinz Mack
+https://www.galerie-breckner.de/shop/heinz-mack-structure-vivante-siebdruck-2014/
+https://www.art-limited.shop/product-page/mack-structure-vivante-2014
+https://www.artsy.net/artwork/heinz-mack-untitled-dynamic-structure
+https://artsandculture.google.com/asset/dynamic-structures-heinz-mack/JgHFam5S1yce1Q
+https://www.0-archive.info/heinz-mack.html
+
+## White and Black in Art
+https://www.pinterest.com/greatbigcanvas/black-white-art/
+https://www.etsy.com/de/market/black_and_white_art
+https://artincontext.org/famous-black-and-white-paintings/
+https://textielmuseum.nl/en/tentoonstellingen/black-white/
+https://www.carredartistes.com/en-fr/blog/a-look-into-the-black-and-white-painting
+
 White and Black by Wassiy Kandinsky
 White and Black by Piet Mondrian
 Wassily Kandinsky Point to Line to Surface
+
+
+
+
+
+
+
