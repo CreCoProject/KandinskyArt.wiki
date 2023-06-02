@@ -12,3 +12,5 @@ or even dedicated to him.
 [[ The Kandinsky Circle Weight Contrast V1 ]]
 
 [[ The Kandinsky Rectangle Contrast V1 ]]
+
+[[ Kandinsky Rectangle Structur Easy V1 ]]
