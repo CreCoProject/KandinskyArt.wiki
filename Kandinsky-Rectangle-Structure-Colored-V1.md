@@ -67,12 +67,53 @@ https://www.masterclass.com/articles/color-in-art-explained
 https://theartyteacher.com/color-theory-in-art/
 https://en.citaliarestauro.com/what-is-colour-in-art/
 
-Colors by Wassily Kandinsky
-Colors by Piet Mondrian
-Structure in Art
-Structure by Wassily Kandinsky
-Structure by Piet Mondrian
-Experiments in Art
-Experiments by Wassily Kandinsky
-Experiments by Piet Mondrian
-Wassily Kandinsky Point to Line to Plane
+## Colors by Wassily Kandinsky
+https://artsandculture.google.com/story/nwXxmHuhPl1jLg
+https://artwizard.eu/wassily-kandinsky---how-the-blue-color-sounds-ar-93
+https://www.sybariscollection.com/wassily-kandinsky-what-does-colour-sound/
+https://study.com/academy/lesson/wassily-kandinskys-color-theory.html
+https://sonnetsincolour.org/2015/07/kandinsky-on-the-inner-meanings-of-colours/
+
+## Colors by Piet Mondrian
+https://color.adobe.com/De-Stijl---Piet-Mondrian-color-theme-6225068/
+https://artincontext.org/piet-mondrian/
+https://www.kazoart.com/blog/en/piet-mondrian-color-block-harmony/
+https://www.kazoart.com/blog/en/piet-mondrian-color-block-harmony/
+https://isfdn.org/art-docent-lessons/all-grades/mondrians-primary-colors/
+
+## Structure in Art
+https://alg.manifoldapp.org/read/introduction-to-art-design-context-and-meaning/section/0af11327-5ea5-4cd5-a44d-7901ce9738a0
+https://www.arcyart.com/ad-structure.htm
+https://www.britannica.com/art/structure-art
+https://lvilleart.org/formal-structure/
+https://en.wikipedia.org/wiki/Structural_art
+
+## Structure by Wassily Kandinsky
+https://www.wassilykandinsky.net/work-374.php
+https://www.wassilykandinsky.net/work-680.php
+https://www.thehistoryofart.org/wassily-kandinsky/merry-structure/
+https://www.wikiart.org/en/wassily-kandinsky/merry-structure-1926
+https://www.yourdecoration.de/products/pgm-wk-490-wassily-kandinsky-structure-joyeuse-kunstdruck-60x80cm
+
+## Structure by Piet Mondrian
+https://www.amazon.de/Piet-Mondrian-Engl-ed-Basic/dp/3822888850
+https://www.piet-mondrian.org/
+https://www.researchgate.net/figure/A-Mondrian-like-structure-created-from-a-two-dimensional-point-set-utilizing-KdTrees_fig2_336315926
+https://www.archdaily.com/891083/why-are-architects-so-obsessed-with-piet-mondrian
+https://arxiv.org/pdf/2011.00843
+
+## Experiments in Art
+https://en.wikipedia.org/wiki/Experiments_in_Art_and_Technology
+https://monoskop.org/Experiments_in_Art_and_Technology
+https://www.experimentsinartandtechnology.org/
+https://www.youtube.com/watch?v=B0coC9CxER4
+https://journals.openedition.org/angles/962
+
+## Experiments by Piet Mondrian
+https://theartexperiments.com/the-piet-mondrian-experiments/
+https://www.researchgate.net/figure/Paintings-used-in-our-experiments-a-Composition-with-Grid-1-Piet-Mondrian-1918-b_fig4_257564503
+https://www.singulart.com/en/blog/2020/01/20/gray-tree-1911-piet-mondrians-early-experiments-with-cubism/
+https://how2play.today/mondrianprojects/
+https://christopherpjones.medium.com/the-evolution-of-mondrians-early-paintings-towards-abstraction-6898cd3fcdc6
+
+## Wassily Kandinsky Point to Line to Plane
