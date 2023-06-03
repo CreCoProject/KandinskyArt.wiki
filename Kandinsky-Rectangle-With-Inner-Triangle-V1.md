@@ -118,27 +118,29 @@ https://www.wassilykandinsky.net/book-117.php
 https://www.amazon.com/Point-Line-Plane-Dover-History/dp/0486238083
 
 https://www.bauhaus-bookshelf.org/bauhaus-book-9-vassily-kandinsky-point-and-line-to-plane_pdf.html
+
 https://www.holybooks.com/wp-content/uploads/Point-and-Line-to-Plane-by-Kandinsky.pdf
+
 http://kabk.github.io/govt-theses-15-viktorija-liaudanskaite-media-art-in-the-light-of-kandinskys-theory-of-interactivity/chapter3.html
 
 ## Drawing Theory
 https://design.tutsplus.com/categories/drawing-theory
+
 https://journals.open.tudelft.nl/footprint/article/download/722/898/1015
+
 http://www.drawingcoach.com/drawing-theory.html
+
 https://www.pinterest.com/100creatures/theory/
+
 https://intenseminimalism.com/2016/a-short-theory-of-learning-how-to-draw/
 
 ## Painting Theory
 https://en.wikipedia.org/wiki/Theory_of_painting
+
 https://www.artistsnetwork.com/art-mediums/pastel/the-two-ts-of-painting-theory-and-technique-part-1-the-contrast-effect/
+
 https://www.artforum.com/print/198003/towards-a-theory-practice-of-painting-35827#
+
 https://paintingtheory.com/
+
 https://drawpaintacademy.com/a-comprehensive-guide-to-color-theory-for-artists/
-
-
-
-
-
-
-
-
