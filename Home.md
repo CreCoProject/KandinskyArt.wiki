@@ -14,3 +14,5 @@ or even dedicated to him.
 [[ The Kandinsky Rectangle Contrast V1 ]]
 
 [[ Kandinsky Rectangle Structur Easy V1 ]]
+
+[[ Kandinsky Rectangle Structure Colored V1 ]]
