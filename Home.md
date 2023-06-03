@@ -16,3 +16,5 @@ or even dedicated to him.
 [[ Kandinsky Rectangle Structur Easy V1 ]]
 
 [[ Kandinsky Rectangle Structure Colored V1 ]]
+
+[[ Kandinsky Rectangle With Inner Rectangle V1 ]]
