@@ -63,13 +63,67 @@ https://abstractmath.org/MM/MMMathStructure.htm
 https://truebeautyofmath.com/what-is-a-mathematical-structure/
 https://www2.mat.ulaval.ca/fileadmin/Pages_personnelles_des_profs/hm/H14_Mac_Lane_Phil_Math_1996.pdf
 
-Structures by Wassily Kandinsky
-Structures by Heinz Mack
-Experiments in Art
-Experiments by Wassily Kandinsky
-Experiments by Heinz Mack
-Colors in Art
-Colors by Wassily Kandinsky
-Colors by Heinz Mack
+## Structures by Wassily Kandinsky
+https://www.bingold-online-shop.de/wassily-kandinsky-structure-joyeuse.html
+https://www.wassilykandinsky.net/work-374.php
+https://www.wassilykandinsky.net/work-680.php
+https://buch-sauermann.de/shop/item/9783959292658/kandinsky-floating-structures-2024-von-wassily-kandinsky-geheftet
+https://www.pinterest.com/pin/388224430354986168/
+
+## Structures by Heinz Mack
+https://www.galerie-breckner.de/shop/heinz-mack-structure-vivante-siebdruck-2014/
+https://www.art-limited.shop/product-page/mack-structure-vivante-2014
+https://cortesigallery.com/exhibitions/heinz-mack-strutture-di-energia-structures-of-energy/
+https://artsandculture.google.com/asset/dynamic-structures-heinz-mack/JgHFam5S1yce1Q
+https://www.lempertz.com/en/catalogues/lot/1177-1/12-heinz-mack.html
+
+## Experiments in Art
+https://en.wikipedia.org/wiki/Experiments_in_Art_and_Technology
+https://monoskop.org/Experiments_in_Art_and_Technology
+https://www.experimentsinartandtechnology.org/
+https://www.tate.org.uk/art/art-terms/e/experiments-art-and-technology-eat
+https://www.youtube.com/watch?v=B0coC9CxER4
+
+## Experiments by Wassily Kandinsky
+https://artsandculture.google.com/experiment/play-a-kandinsky/sgF5ivv105ukhA
+https://experiments.withgoogle.com/play-a-kandinsky
+https://modernistreviewcouk.wordpress.com/2021/09/30/wassily-kandinsky-and-his-engagement-with-experimental-psychology/
+https://www.eurobuch.com/buch/isbn/5990075979.html
+
+## Experiments by Heinz Mack
+https://www.swr.de/swr2/leben-und-gesellschaft/heinz-mack-bildhauer-und-maler-swr2-zeitgenossen-2022-10-15-100.html
+https://www.spiegel.de/kultur/gesellschaft/heinz-mack-der-zero-gruender-im-museum-frieder-burda-a-1035256.html
+https://www.hirmerverlag.de/uk/titel-1-1/mack_sahara-2298/
+https://kups.ub.uni-koeln.de/25049/1/Sotke_Sahara_Mack.pdf
+
+## Colors in Art
+https://artincontext.org/color-in-art/
+https://thevirtualinstructor.com/Color.html
+https://www.masterclass.com/articles/color-in-art-explained
+https://theartyteacher.com/color-theory-in-art/
+https://en.citaliarestauro.com/what-is-colour-in-art/
+
+## Colors by Wassily Kandinsky
+https://artsandculture.google.com/story/nwXxmHuhPl1jLg
+https://artwizard.eu/wassily-kandinsky---how-the-blue-color-sounds-ar-93
+https://www.sybariscollection.com/wassily-kandinsky-what-does-colour-sound/
+https://study.com/academy/lesson/wassily-kandinskys-color-theory.html
+https://www.faena.com/aleph/what-do-colors-sound-like-according-to-wassily-kandinsky
+
+## Colors by Heinz Mack
+https://www.galerie-geiger.de/publications/heinz-mack-colors/
+https://www.artedio.de/heinz-mack-grafik-siebdruck-colors-turn-around
+https://www.artnet.com/galleries/galerie-geiger/heinz-mack-colors
+https://www.galerie-am-dom.de/kuenstler/heinz-mack/26359/color-frame-gerahmt
+https://artfacts.net/exhibition/heinz-mack-colors/986858
+
 Black White by Wassily Kandinsky
 Black White by Heinz Mack 
+
+
+
+
+
+
+
+
