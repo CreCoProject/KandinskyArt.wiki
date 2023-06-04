@@ -20,3 +20,5 @@ or even dedicated to him.
 [[ Kandinsky Rectangle With Inner Rectangle V1 ]]
 
 [[ Kandinsky Rectangle With Inner Triangle V1 ]]
+
+[[ Kandinsky Rectangle Structure With Inner Circle V1 ]]
