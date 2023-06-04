@@ -19,19 +19,74 @@ So one Problem is that Heinz Mack and
 Zero has not written a Theory about
 Structure Painting.
 
-Wassily Kandinsky
-Heinz Mack
-Artists Group Zero
-Rectangles by Wassily Kandinsky
-Rectangles by Heinz Mack
-Circles by Wassily Kandinsky
-Circles by Heinz Mack
-Geometric Figures
-Geometric Figures by Wassily Kandinsky
-Geometric Figures by Heinz Mack
-Experiments by Wassily Kandinsky
-Experiments by Heinz Mack
-Colors by Wassily Kandinsky
+## Wassily Kandinsky
+https://en.wikipedia.org/wiki/Wassily_Kandinsky
+https://www.britannica.com/biography/Wassily-Kandinsky
+https://www.tate.org.uk/art/artists/wassily-kandinsky-1382
+https://www.barnebys.de/blog/10-dinge-die-man-uber-wassily-kandinsky-wissen-sollte
+https://www.theartstory.org/artist/kandinsky-wassily/
+
+## Heinz Mack
+https://en.wikipedia.org/wiki/Heinz_Mack
+https://www.artnet.com/artists/heinz-mack/
+https://www.beck-eggeling.de/en/artists/heinz_mack
+https://sammlung.staedelmuseum.de/en/person/mack-heinz
+https://www.guggenheim.org/artwork/artist/heinz-mack
+
+## Artists Group Zero
+https://en.wikipedia.org/wiki/Zero_(art)
+https://magazine.artland.com/art-movement-zero-group/
+https://www.tate.org.uk/art/art-terms/z/zero
+http://www.artspace.com/magazine/art_101/zero-group
+https://www.artsy.net/gene/group-zero
+
+## Rectangles by Wassily Kandinsky
+https://www.wikiart.org/en/wassily-kandinsky/three-rectangles-1930
+https://www.wassilykandinsky.net/work-357.php
+https://www.wassilykandinsky.net/work-614.php
+https://www.bildergipfel.de/fine_art_prints/search_by_art_styles/20th_century/13_rectangles_wassily_kandinsky
+https://www.bildergipfel.de/fine_art_prints/favorite_artists/wassily_kandinsky/varied_rectangles_1929_wassily_kandinsky
+
+## Circles by Wassily Kandinsky
+https://philamuseum.org/collection/object/51019
+https://www.wassilykandinsky.net/work-247.php
+https://www.wassilykandinsky.net/work-370.php
+https://www.thecollector.com/why-did-wassily-kandinsky-paint-circles/
+https://www.kunstkopie.de/a/wassily-kandinsky/concentriccircles.html
+
+## Geometric Figures
+https://www.math-salamanders.com/list-of-geometric-shapes.html
+https://www.splashlearn.com/math-vocabulary/geometric-shapes
+https://www.math.net/geometric-figures
+https://www.cuemath.com/geometry/geometric-shapes/
+https://www.mashupmath.com/geometric-shapes
+
+## Geometric Figures by Wassily Kandinsky
+https://sites.google.com/education.nsw.gov.au/tau-cc-world-of-kandinsky/lesson-2-kandinsky-abstract-shapes
+https://massmediandculture.com/kandinsky/
+https://www.pinterest.com/pin/elements-of-design-shape--406238828857347551/
+https://www.guggenheim.org/learning-through-art/art-investigation/shapes-and-sounds
+https://www.mutualart.com/Artwork/Abstract-composition--geometric-shapes/A343F290D9717920
+
+## Experiments by Wassily Kandinsky
+https://artsandculture.google.com/experiment/play-a-kandinsky/sgF5ivv105ukhA
+https://experiments.withgoogle.com/play-a-kandinsky
+https://modernistreviewcouk.wordpress.com/2021/09/30/wassily-kandinsky-and-his-engagement-with-experimental-psychology/
+https://www.buchfreund.de/de/d/e/9785990075979/kandinsky-theories-and-experiments-from-various?bookId=97721746
+
+## Experiments by Heinz Mack
+https://www.swr.de/swr2/leben-und-gesellschaft/heinz-mack-bildhauer-und-maler-swr2-zeitgenossen-2022-10-15-100.html
+https://www.spiegel.de/kultur/gesellschaft/heinz-mack-der-zero-gruender-im-museum-frieder-burda-a-1035256.html
+https://sculpturemagazine.art/seeing-the-light-a-conversation-with-heinz-mack/
+https://www.hirmerverlag.de/uk/titel-1-1/mack_sahara-2298/
+
+## Colors by Wassily Kandinsky
+https://artsandculture.google.com/story/nwXxmHuhPl1jLg
+https://artwizard.eu/wassily-kandinsky---how-the-blue-color-sounds-ar-93
+https://study.com/academy/lesson/wassily-kandinskys-color-theory.html
+https://www.sybariscollection.com/wassily-kandinsky-what-does-colour-sound/
+https://www.getty.edu/research/exhibitions_events/exhibitions/bauhaus/new_artist/form_color/interactive/
+
 Colors by Heinz Mack
 Structure by Wassily Kandinsky
 Structure by Heinz Mack
