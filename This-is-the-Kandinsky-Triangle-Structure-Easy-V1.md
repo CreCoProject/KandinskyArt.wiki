@@ -16,4 +16,22 @@ I will change this to a Triangular Structure.
 The main Problem of Structure Painting is,
 that there is no such Theory like Wassily
 Kandinskys Point to Line to Plane especial
-for the Painting with Structure. 
+for the Painting with Structure.
+
+Wasily Kandinsky
+Heinz Mack
+Artists Group Zero
+Triangles in Art
+Triangles by Wassily Kandinsky
+Triangle by Heinz Mack
+Structures in Math
+Structures by Wassily Kandinsky
+Structures by Heinz Mack
+Experiments in Art
+Experiments by Wassily Kandinsky
+Experiments by Heinz Mack
+Colors in Art
+Colors by Wassily Kandinsky
+Colors by Heinz Mack
+Black White by Wassily Kandinsky
+Black White by Heinz Mack 
