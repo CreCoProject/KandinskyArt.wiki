@@ -21,3 +21,26 @@ Rectangular Structure.
 The Rectangular Structure is the Basic Structure
 in Painting. And is also the Structure of the
 Paintings of Piet Mondrian.
+
+Wassily Kandinsky
+Heinz Mack
+Artists Group Zero
+Piet Mondrian
+Triangles by Wassily Kandinsky
+Triangles by Heinz Mack
+Triangles by Piet Mondrian
+Colors by Wassily Kandinsky
+Colors by Heinz Mack
+Colors by Piet Mondrian
+Tension in Art
+Tension by Wassily Kandinsky
+Tension by Heinz Mack
+Tension by Piet Mondrian
+Structure in Art
+Structure by Wassily Kandinsky
+Structure by Heinz Mack
+Structure by Piet Mondrian
+Rectangular Structure in Art
+Rectangular Structure by Wassily Kandinsky
+Rectangular Structure by Heinz Mack
+Rectangular Structure by Piet Mondrian
