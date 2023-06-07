@@ -91,11 +91,52 @@ https://www.getty.edu/education/for_teachers/building_lessons/elements.html
 https://artincontext.org/elements-of-art/
 https://massart.edu/sites/default/files/Principles%20and%20Elements.pdf
 
-Areas by Wassily Kandinsky
-Areas by Heinz Mack
-Areas by Piet Mondrian
-Shades of Grey in Art
-Shades of Grey by Wassily Kandinsky
-Shades of Grey by Heinz Mack
-Shades of Grey by Piet Mondrian
-Wassily Kandinsky Pont to Line to Plane
+## Areas by Wassily Kandinsky
+https://de.wikipedia.org/wiki/Datei:Vassily_Kandinsky,_1913_-_Landscape_With_Red_Spots.jpg
+https://theculturetrip.com/europe/russia/articles/the-5-best-places-to-see-wassily-kandinsky-s-art/
+https://www.museothyssen.org/en/collection/artists/kandinsky-wassily/picture-three-spots-no-196
+https://commons.wikimedia.org/wiki/File:Picture_with_Three_Spots_by_Wassily_Kandinsky,_1914_AD,_oil_on_canvas_-_Museo_Nacional_Centro_de_Arte_Reina_Sof%C3%ADa_-_DSC08778.JPG
+
+## Areas by Piet Mondrian
+https://www.pinterest.com/pin/piet-mondrian-area-and-perimeter-art-in-2022--747738344393307701/
+https://www.prints.co.nz/page/fine-art/PROD/595
+https://www.mondrianroute.com/areas
+https://www.youtube.com/watch?v=RM0HFvg6Ezw
+https://www.kingandmcgaw.com/prints/piet-mondrian/composition-with-coloured-areas-1917-436700
+
+## Shades of Grey in Art
+https://za.pinterest.com/artpropelled/shades-of-grey/
+https://www.etsy.com/market/shades_grey_wall_art
+https://artincontext.org/shades-of-gray-color/
+
+## Shades of Gray by Wassily Kandinsky
+https://www.wassily-kandinsky.org/In-Grey.jsp
+https://kuadros.com/products/gris-gris-marron-no-138-wassily-kandinsky
+https://emeraldpropainting.com/color-theory-wassily-kandinsky/
+https://www.unique-canvas.com/artprints/wassily-kandinsky-artwork-912270.html
+
+## Shades of Gray by Heinz Mack
+https://www.alethea-magazine.com/heinz-mack---vibration-of-light---collateral-event-of-the-59th-international-art-exhibition---la-biennale-di-venezia---6-april-202
+https://www.galerie-geiger.de/exhibitions/heinz-mack-_-colors/
+https://www.pinterest.com/pin/311452130463299458/
+https://sammlung.staedelmuseum.de/de/werk/dynamische-struktur-weiss
+https://arttrade.io/assets/window/
+
+## Shades of Gray by Piet Mondrian
+https://www.pinterest.com/pin/621004236105573081/
+https://www.youtube.com/watch?v=Pz_ZICqJuc8
+https://www.piet-mondrian.org/the-gray-tree.jsp
+https://www.singulart.com/en/blog/2020/01/20/gray-tree-1911-piet-mondrians-early-experiments-with-cubism/
+https://www.artchive.com/artwork/gray-tree-piet-mondrian-1911/
+
+## Wassily Kandinsky Pont to Line to Plane
+https://www.wassilykandinsky.net/book-117.php
+https://www.amazon.com/Point-Line-Plane-Dover-History/dp/0486238083
+https://www.bauhaus-bookshelf.org/bauhaus-book-9-vassily-kandinsky-point-and-line-to-plane_pdf.html
+https://www.holybooks.com/wp-content/uploads/Point-and-Line-to-Plane-by-Kandinsky.pdf
+http://kabk.github.io/govt-theses-15-viktorija-liaudanskaite-media-art-in-the-light-of-kandinskys-theory-of-interactivity/chapter3.html
+
+
+
+
+
