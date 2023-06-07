@@ -26,3 +26,5 @@ or even dedicated to him.
 [[ This is the Kandinsky Triangle Structure Easy V1 ]]
 
 [[ Kandinsky Triangle Structure Colored V1 ]]
+
+[[ Kandinsky Triangle Structure with Inner Rectangle V1 ]]
