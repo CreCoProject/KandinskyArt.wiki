@@ -20,3 +20,94 @@ Line to Plane, in which he describe the
 Theory of Abstract Painting. The Problem
 here is that there is not such a Book about
 Structures in Painting and Sculpting. 
+
+## Wassily Kandinsky
+https://www.britannica.com/biography/Wassily-Kandinsky
+https://en.wikipedia.org/wiki/Wassily_Kandinsky
+https://www.tate.org.uk/art/artists/wassily-kandinsky-1382
+https://www.theartstory.org/artist/kandinsky-wassily/
+https://www.artelino.com/articles/wassily_kandinsky.asp
+
+## Heinz Mack
+https://en.wikipedia.org/wiki/Heinz_Mack
+https://www.artnet.com/artists/heinz-mack/
+https://www.artsy.net/artist/heinz-mack
+https://www.beck-eggeling.de/en/artists/heinz_mack
+https://sammlung.staedelmuseum.de/en/person/mack-heinz
+
+## Artists Group Zero
+https://magazine.artland.com/art-movement-zero-group/
+https://en.wikipedia.org/wiki/Zero_(art)
+https://www.tate.org.uk/art/art-terms/z/zero
+https://www.artsy.net/gene/group-zero
+https://www.christies.com/features/The-art-and-vision-of-Group-Zero-11681-1.aspx
+
+## Rectangles in Math
+https://www.splashlearn.com/math-vocabulary/geometry/rectangle
+https://www.mathsisfun.com/geometry/rectangle.html
+https://en.wikipedia.org/wiki/Rectangle
+https://byjus.com/maths/rectangle/
+https://brighterly.com/math/rectangle/
+
+## Rectangles by Wassily Kandinsky
+https://www.wikiart.org/en/wassily-kandinsky/three-rectangles-1930
+https://www.wassilykandinsky.net/work-614.php
+https://www.wassilykandinsky.net/work-357.php
+https://artsandculture.google.com/asset/12-rechtecke-thirteen-rectangles-kandinsky-vassily/GwHrkzRqPbaDtA
+https://www.bildergipfel.de/fine_art_prints/search_by_art_styles/20th_century/13_rectangles_wassily_kandinsky
+
+## Triangles in Math
+https://www.mathsisfun.com/triangle.html
+https://en.wikipedia.org/wiki/Triangle
+https://mathworld.wolfram.com/Triangle.html
+https://www.cuemath.com/geometry/triangles/
+https://www.splashlearn.com/math-vocabulary/geometry/triangle
+
+## Triangles by Wassily Kandinsky
+https://www.wassilykandinsky.net/work-246.php
+https://artsandculture.google.com/asset/color-triangle-vassily-kandinsky/VwGzgadjAbERRg
+https://www.kunstkopie.de/a/wassily-kandinsky/withthetriangle.html
+https://www.twinkl.de/resource/wassily-kandinsky-circles-and-triangles-pack-t-m-33016
+https://www.arsmundi.de/en/wassily-kandinsky-picture-colour-triangle-1927-framed-927330/
+
+## Triangles by Heinz Mack
+https://www.artnet.com/artists/heinz-mack/little-blue-triangle-a-tVzfnp8J3GHKcarETXEKdQ2
+https://www.tripadvisor.com/ShowUserReviews-g187373-d10445129-r604554994-Mackbrunnen-Dusseldorf_North_Rhine_Westphalia.html
+
+## Circles in Math
+https://en.wikipedia.org/wiki/Circle
+https://www.cuemath.com/geometry/circles/
+https://byjus.com/maths/circles/
+https://www.mathsisfun.com/geometry/circle.html
+https://www.splashlearn.com/math-vocabulary/geometry/circle
+
+## Circles by Wassily Kandinsky
+https://philamuseum.org/collection/object/51019
+https://www.wassilykandinsky.net/work-247.php
+https://www.wassilykandinsky.net/work-370.php
+https://www.kunstkopie.de/a/wassily-kandinsky/concentriccircles.html
+https://www.thecollector.com/why-did-wassily-kandinsky-paint-circles/
+
+## Black and White by Wassily Kandinsky
+https://www.wassilykandinsky.net/work-312.php
+https://posterandframe.com/products/wassily-kandinsky-x-pstr-studio-wassily-kandinsky-black-white-ii
+https://www.meisterdrucke.de/kunstdrucke/Wassily-Kandinsky/798349/Schwarz-und-Wei%C3%9F,-20.-Jahrhundert.html
+https://artsandculture.google.com/asset/black-on-white-kandinsky-vassily/EwE828H_Ao5D7A
+https://artsandculture.google.com/asset/black-on-white-kandinsky-vassily/EwE828H_Ao5D7A
+
+## Black and White by Heinz Mack
+https://m.facebook.com/atelierheinzmack/photos/a.1436104419821603/2985618848203478/?type=3&__tn__=-R
+
+## Structures in Math
+https://en.wikipedia.org/wiki/Mathematical_structure
+https://en.wikipedia.org/wiki/Structure_(mathematical_logic)
+https://abstractmath.org/MM/MMMathStructure.htm
+https://truebeautyofmath.com/what-is-a-mathematical-structure/
+https://www2.mat.ulaval.ca/fileadmin/Pages_personnelles_des_profs/hm/H14_Mac_Lane_Phil_Math_1996.pdf
+
+Structures by Wassily Kandinsky
+Structures by Heinz Mack
+Structures in Art
+Structure in Painting
+Structures in Sculpting
+Wassily Kandinsky Point to Line to Plane
