@@ -30,3 +30,5 @@ or even dedicated to him.
 [[ Kandinsky Triangle Structure with Inner Rectangle V1 ]]
 
 [[ Kandinsky Triangle Structure with inner Triangle V1 ]]
+
+[[ Kandinsky Triangle Structure with inner CircleV1 ]]
