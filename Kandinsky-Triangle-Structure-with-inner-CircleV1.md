@@ -105,9 +105,20 @@ https://abstractmath.org/MM/MMMathStructure.htm
 https://truebeautyofmath.com/what-is-a-mathematical-structure/
 https://www2.mat.ulaval.ca/fileadmin/Pages_personnelles_des_profs/hm/H14_Mac_Lane_Phil_Math_1996.pdf
 
-Structures by Wassily Kandinsky
+## Structures by Wassily Kandinsky
+https://www.bingold-online-shop.de/wassily-kandinsky-structure-joyeuse.html
+https://www.zvab.com/9783960133124/Wassily-Kandinsky-Floating-Structures-2018-396013312X/plp
+
 Structures by Heinz Mack
 Structures in Art
 Structure in Painting
 Structures in Sculpting
 Wassily Kandinsky Point to Line to Plane
+
+
+
+
+
+
+
+
